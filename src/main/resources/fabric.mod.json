@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "snoopieclient",
+  "version": "${version}",
+  "name": "Snoopie Client",
+  "description": "A customizable client-side utility and HUD mod.",
+  "authors": ["Snoopie"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["gg.snoopie.client.SnoopieClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
